@@ -16,6 +16,15 @@ import duval03 from "../assets/Jason_Duval_03.webp"
 import duval04 from "../assets/Jason_Duval_04.webp"
 import duval05 from "../assets/Jason_Duval_05.webp"
 
+import lucia_01 from "../assets/Lucia_Caminos_01.webp"
+import lucia_02 from "../assets/Lucia_Caminos_02.webp"
+import lucia_03 from "../assets/Lucia_Caminos_05.webp"
+
+
+
+
+
+
 ---
 
 <Layout>
@@ -228,7 +237,7 @@ import duval05 from "../assets/Jason_Duval_05.webp"
 />
 <img 
   id="lucia01"
-  src="/src/assets/Lucia_Caminos_01.webp"
+  src={lucia_01.src}
   alt="lucia 1"
   class="absolute bottom-[-20%] left-[5%] w-[500px] md:w-[600px] lg:w-[600px] h-auto z-90 opacity-0  pointer-events-none"
 />
@@ -236,7 +245,7 @@ import duval05 from "../assets/Jason_Duval_05.webp"
 
 <img 
   id="lucia02"
-  src="/src/assets/Lucia_Caminos_02.webp"
+  src={lucia_02.src}
   alt="lucia 2"
  class="absolute bottom-[-90%] left-[55%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90 opacity-0  pointer-events-none"
 />
@@ -244,7 +253,7 @@ import duval05 from "../assets/Jason_Duval_05.webp"
 
  <img 
   id="lucia03"
-  src="/src/assets/Lucia_Caminos_05.webp"
+  src={lucia_03.src}
   alt="lucia3"
   class="absolute bottom-[-170%] left-[13%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90 opacity-0 pointer-events-none"
 
@@ -322,6 +331,38 @@ import duval05 from "../assets/Jason_Duval_05.webp"
   </div>
 
 </div>
+  
+  <div class="absolute inset-0 flex items-center justify-center z-20 pointer-events-none">
+  
+  <div 
+    id="thirdp"
+    class="flex flex-col items-start  px-5 md:px-15 text-left text-white opacity-0 max-w-4xl mx-auto w-full gap-6"
+  >
+    <h1 class="text-2xl md:text-6xl font-black tracking-tighter text-amber-100 uppercase">
+     Lo único que importa es a quién <br />
+     conoces y lo que tienes
+    </h1>
+    <br />
+
+
+
+    <p class="text-2xl md:text-3xl font-extrabold leading-tight text-[#DCCDDB]">
+     Una vida <br />
+     con Jason <br />
+     podría ser su <br />
+     oportunidad para <br />
+     salir adelante.
+    </p>
+
+   <p class="ml-auto text-left text-xl md:text-2xl leading-relaxed text-zinc-100 font-medium max-w-2xl">
+     Conocer a Lucia podría ser<br />
+     lo mejor o lo peor que le<br />
+     haya pasado. Jason tiene<br />
+     claro cómo le gustaría que<br />
+     acabara la historia, pero ahora<br />
+     mismo es difícil saberlo.
+   </p>
+  </div>
 
 
 
@@ -524,6 +565,23 @@ tl.to(video, {
  });
 
 
+ "thirdp"
+   tl.fromTo(
+  ["#thirdp"],
+  { y: "110vh", opacity: 1 },
+  { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 120
+  );
+  
+
+
+// TEXTO + IMAGEN se van hacia arriba juntos
+ tl.to(
+  ["#thirdp"],
+  { y: "-200vh", opacity: 0, ease: "none", duration: 15 }
+ );
+
+
+
 
 
 
@@ -550,6 +608,12 @@ tl.to(video, {
   opacity: 0, 
   duration: 5
  }, 85);
+
+
+   tl.to(video, { 
+  opacity: 0, 
+  duration: 5
+ }, 125);
 
 
 
