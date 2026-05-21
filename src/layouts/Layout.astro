@@ -1,0 +1,99 @@
+---
+import Scrolling from"../assets/keep-scrolling.svg"
+---
+
+<!doctype html>
+<html lang="en">
+	<head>
+		<meta charset="UTF-8" />
+		<meta name="viewport" content="width=device-width" />
+		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+		<title>gta-vi-gt.</title>
+	</head>
+	<body>
+		<slot />
+		<Scrolling 
+		  class="fixed bottom-3 right-0 left-0 mx-auto text-pink-300 drop-shadow-2xl animate-bounce-pulse"
+		/>
+		
+	</body>
+</html>
+
+<style is:global>
+	@import "tailwindcss";
+	
+
+	@theme {
+		--fonts-sans: "GTA", system-ui, sans-serif;
+		--fonts-narrow: "GTANarrow", system-ui, sans-serif;
+
+		--animate-bounce-pulse: bounce-pulse 2s ease-in-out infinite;
+	}
+
+
+	@keyframes bounce-pulse{
+		0% {
+			transform: translateY(0);
+			scale: 0.8;
+			opacity: 0.8;		
+
+		}
+		50% {
+			trasnform: translateY(-5PX);
+			opacity: 1;
+			scale: 1;
+		}
+
+		100% {
+			trasnform: translateY(0);
+			opacity: 0.8;
+			scale: 0.8;
+		}
+
+	}
+	
+
+	html,
+	body {
+		background: #111;
+		height: 300vh;
+		overflow-x: hidden;
+		overscroll-behavior: none;
+		color: white;
+		margin: 0;
+		width: 100%;
+		
+	}
+
+	@font-face { 
+		font-family: GTA;
+		src: url("/fonts/gta-regular.woff");
+		font-weight: normal;
+		font-style: normal;
+		font-display: swap;
+
+	}
+	@font-face { 
+		font-family: GTA;
+		src: url("/fonts/gta-bold.woff");
+		font-weight: bold;
+		font-style: normal;
+		font-display: swap;
+		}
+		@font-face { 
+		font-family: GTA;
+		src: url("/fonts/gta-semibold.woff");
+		font-weight: 600;
+		font-style: normal;
+		font-display: swap;
+		}
+
+
+	@font-face { 
+		font-family: GTANarrow;
+		src: url("/fonts/gta-narrow.woff");
+		font-weight: normal;
+		font-style: normal;
+		font-display: swap;
+	}
+</style>
