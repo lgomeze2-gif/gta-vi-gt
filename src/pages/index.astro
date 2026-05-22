@@ -19,6 +19,10 @@ import duval05 from "../assets/Jason_Duval_05.webp"
 import lucia_01 from "../assets/Lucia_Caminos_01.webp"
 import lucia_02 from "../assets/Lucia_Caminos_02.webp"
 import lucia_03 from "../assets/Lucia_Caminos_05.webp"
+import lucia_04 from "../assets/LuciaC_04.webp"
+import lucia_05 from "../assets/LuciaC_05.webp"
+import lucia_06 from "../assets/LuciaC_06.webp"
+import JC from "../assets/outro.webp"
 
 
 
@@ -258,6 +262,38 @@ import lucia_03 from "../assets/Lucia_Caminos_05.webp"
   class="absolute bottom-[-170%] left-[13%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90 opacity-0 pointer-events-none"
 
  />
+ <img 
+  id="lucia04"
+  src={lucia_04.src}
+  alt="lucia 4"
+  class="absolute bottom-[-120%] left-[5%] w-[500px] md:w-[400px] lg:w-[600px] h-auto z-90 opacity-0  pointer-events-none"
+/>
+
+
+
+
+<img 
+  id="lucia05"
+  src={lucia_05.src}
+  alt="lucia 5"
+ class="absolute bottom-[-200%] left-[55%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90 opacity-0  pointer-events-none"
+/>
+
+
+ <img 
+  id="lucia06"
+  src={lucia_06.src}
+  alt="lucia6"
+  class="absolute bottom-[-97%] left-[55%] w-[500px] md:w-[600px] lg:w-[500px] h-auto z-90 opacity-0 pointer-events-none"
+
+ />
+<img
+  id="jc01"
+  src={JC.src}
+  alt="luciaJ"
+  class="fixed inset-0 w-screen h-screen object-cover"
+/>
+ 
 
 
 
@@ -343,10 +379,11 @@ import lucia_03 from "../assets/Lucia_Caminos_05.webp"
      conoces y lo que tienes
     </h1>
     <br />
+     <br />
 
 
 
-    <p class="text-2xl md:text-3xl font-extrabold leading-tight text-[#DCCDDB]">
+    <p class="text-2xl md:text-4xl font-extrabold leading-tight text-[#DCCDDB] ml-auto">
      Una vida <br />
      con Jason <br />
      podría ser su <br />
@@ -354,13 +391,12 @@ import lucia_03 from "../assets/Lucia_Caminos_05.webp"
      salir adelante.
     </p>
 
-   <p class="ml-auto text-left text-xl md:text-2xl leading-relaxed text-zinc-100 font-medium max-w-2xl">
-     Conocer a Lucia podría ser<br />
-     lo mejor o lo peor que le<br />
-     haya pasado. Jason tiene<br />
-     claro cómo le gustaría que<br />
-     acabara la historia, pero ahora<br />
-     mismo es difícil saberlo.
+   <p class="text-xl md:text-2xl leading-relaxed text-zinc-300 font-medium max-w-2xl -mt-30">
+     Recién salida de prisión <br />
+     y lista para cambiar las <br />
+     tornas a su favor, Lucia <br />
+     está decidida a cumplir su <br />
+     plan cueste lo que cueste.
    </p>
   </div>
 
@@ -567,19 +603,29 @@ tl.to(video, {
 
  "thirdp"
    tl.fromTo(
-  ["#thirdp"],
+  ["#thirdp","#lucia04","#lucia05","#lucia06"],
   { y: "110vh", opacity: 1 },
-  { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 120
+  { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 125
   );
   
 
 
 // TEXTO + IMAGEN se van hacia arriba juntos
  tl.to(
-  ["#thirdp"],
-  { y: "-200vh", opacity: 0, ease: "none", duration: 15 }
+  ["#thirdp","#lucia04","#lucia05","#lucia06"],
+  { y: "-350vh", opacity: 0, ease: "none", duration: 15 }
  );
 
+    tl.fromTo(
+  ["#jc01"],
+  { y: "110vh", opacity: 1 },
+  { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 150
+  );
+
+   tl.to(
+  ["#jc01"],
+  { y: "-250vh", opacity: 0, ease: "none", duration: 15 }
+ );
 
 
 
@@ -613,7 +659,7 @@ tl.to(video, {
    tl.to(video, { 
   opacity: 0, 
   duration: 5
- }, 125);
+ }, 130);
 
 
 
