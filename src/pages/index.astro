@@ -399,6 +399,13 @@ import JC from "../assets/outro.webp"
      plan cueste lo que cueste.
    </p>
   </div>
+   
+
+
+
+
+  </div>
+
 
 
 
@@ -423,11 +430,11 @@ import JC from "../assets/outro.webp"
   }
 
   .text-gradient-rockstar {
-    /* Colores más brillantes */
+    
     background: linear-gradient(
       to bottom,
-      #FF2D7D 10%,   /* Rosa vibrante */
-      #FFB382 90%    /* Naranja melocotón */
+      #FF2D7D 10%,   
+      #FFB382 90%    
     
     );
     
@@ -435,9 +442,9 @@ import JC from "../assets/outro.webp"
     background-clip: text;
     -webkit-text-fill-color: transparent;
     
-    /* Importante: quitar cualquier filtro previo */
+    
     filter: none; 
-    /* Brillo extra para que no se vea apagado */
+    
     filter: drop-shadow(0 0 10px rgba(255, 45, 125, 0.3));
 
 
@@ -471,7 +478,7 @@ h2 {
   const tl = gsap.timeline({
     ease: "power2.out",
     scrollTrigger: {
-      scrub: 3,
+      scrub: 5,
     },
   })
 
@@ -487,10 +494,13 @@ h2 {
 	.to("#ps5-logo", {opacity: 1,scale: 1.1,duration: 1}, 0.6)
 	.to("#xbox-logo", {opacity: 1,scale: 1.1,duration: 1}, 0.6)
 	.to("#coming-text", { opacity: 1, duration: 1}, 0.6)
+
+
+
 	
 	tl.to(["#gta-logo-purple", "#ps5-logo", "#xbox-logo", "#coming-text"], {opacity: 0,y: -50,duration: 1}, 2)
   tl.to("#history-slide", {opacity: 1,y: -30,duration: 1,}, 2)
- tl.to("#history-slide", {opacity: 0,duration: 1.1}, 4) // Usamos el mismo tiempo que el video para que sea fluido
+ tl.to("#history-slide", {opacity: 0,duration: 1.1}, 4) 
 
   // primer video 
   tl.to(video, { 
@@ -501,14 +511,12 @@ h2 {
       video.pause();
       video.currentTime = 2.2; 
     }
-  }, 4) // Aparece después de la historia
-  
-  // 2. Esta es la magia: Animamos el reloj del video
-  // Mientras scrolleas esta sección, el video irá del segundo 2 al 3
+  }, 4)
+
   tl.to(video, {
-    currentTime: 3.2, // El destino es el segundo 3
-    duration: 4,    // Aumentamos la duración para que el movimiento sea más lento y preciso
-    ease: "none",   // NUNCA quites el ease: "none", es lo que hace que siga tu mano
+    currentTime: 3.2, 
+    duration: 4,   
+    ease: "none",   
   }, 4)
 
 
@@ -523,13 +531,17 @@ h2 {
   { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 4
   );
   
-
-
-// TEXTO + IMAGEN se van hacia arriba juntos
  tl.to(
   ["#page-jason", "#Jason_D","#Jason_01","#Jason_02"],
   { y: "-200vh", opacity: 0, ease: "none", duration: 13 }
  );
+
+
+
+
+
+
+
 
 //segundo video
  tl.to(video, {
@@ -537,14 +549,17 @@ h2 {
   duration: 0.5,
   onStart: () => {
     video.pause();
-    video.currentTime = 3.5; // ⬅️ INICIO EXACTO
+    video.currentTime = 3.5;
   }
  });
  tl.to(video, {
-  currentTime: 4.4,   // ⬅️ FINAL EXACTO
-  ease: "none",     // OBLIGATORIO para que siga el scrol
-  duration: 2       // Ajusta cuánto scrol ocupa ese segundo
+  currentTime: 4.4,  
+  ease: "none",     
+  duration: 2       
  });
+
+
+
  tl.fromTo(
   ["#secondp", "#Jason_05","#Jason_04","#Jason_03"],
   { y: "110vh", opacity: 1 },
@@ -554,18 +569,20 @@ h2 {
   ["#secondp","#Jason_05","#Jason_04","#Jason_03"],
   { y: "-250vh", opacity: 0, ease: "none", duration: 25 }
  );
+
+
 tl.to(video, {
   opacity: 1,
   duration: 0.5,
   onStart: () => {
     video.pause();
-    video.currentTime = 4.5; // ⬅️ INICIO EXACTO
+    video.currentTime = 4.5;
   }
  });
  tl.to(video, {
-  currentTime: 6.5,   // ⬅️ FINAL EXACTO
-  ease: "none",     // OBLIGATORIO para que siga el scrol
-  duration: 2       // Ajusta cuánto scrol ocupa ese segundo
+  currentTime: 6.5,
+  ease: "none",    
+  duration: 2      
  });
 
 
@@ -578,27 +595,29 @@ tl.to(video, {
   { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 80
   );
   
-
-
-// TEXTO + IMAGEN se van hacia arriba juntos
  tl.to(
   ["#luciac","#lucia01","#lucia02","#lucia03"],
   { y: "-200vh", opacity: 0, ease: "none", duration: 15 }
  );
+
+
+
 
  tl.to(video, {
   opacity: 1,
   duration: 1,
   onStart: () => {
     video.pause();
-    video.currentTime = 0; // ⬅️ INICIO EXACTO
+    video.currentTime = 0; 
   }
  });
  tl.to(video, {
-  currentTime: 1.4,   // ⬅️ FINAL EXACTO
-  ease: "none",     // OBLIGATORIO para que siga el scrol
-  duration: 2       // Ajusta cuánto scrol ocupa ese segundo
+  currentTime: 1.4,   
+  ease: "none",   
+  duration: 2      
  });
+
+
 
 
  "thirdp"
@@ -608,13 +627,14 @@ tl.to(video, {
   { y: "0vh", opacity: 1, ease: "none", duration:  15 }, 125
   );
   
-
-
-// TEXTO + IMAGEN se van hacia arriba juntos
  tl.to(
   ["#thirdp","#lucia04","#lucia05","#lucia06"],
   { y: "-350vh", opacity: 0, ease: "none", duration: 15 }
  );
+
+
+
+
 
     tl.fromTo(
   ["#jc01"],
@@ -626,6 +646,12 @@ tl.to(video, {
   ["#jc01"],
   { y: "-250vh", opacity: 0, ease: "none", duration: 15 }
  );
+
+
+
+
+
+
 
 
 
@@ -659,7 +685,7 @@ tl.to(video, {
    tl.to(video, { 
   opacity: 0, 
   duration: 5
- }, 130);
+ }, 125);
 
 
 
